@@ -34,7 +34,7 @@ export default function ConceptShell({
   const next = idx >= 0 && idx < ORDER.length - 1 ? ORDER[idx + 1] : null;
 
   return (
-    <div className="mx-auto w-full max-w-4xl px-6 py-12">
+    <div className="mx-auto w-full max-w-4xl px-4 py-8 sm:px-6 md:py-12">
       <Link
         href="/"
         className="text-sm text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-100"
@@ -46,15 +46,15 @@ export default function ConceptShell({
         <p className="font-mono text-xs uppercase tracking-widest text-zinc-500">
           Concept {number} of {ORDER.length}
         </p>
-        <h1 className="mt-2 text-4xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50">
+        <h1 className="mt-2 text-2xl font-semibold tracking-tight text-zinc-900 sm:text-3xl md:text-4xl dark:text-zinc-50">
           {title}
         </h1>
-        <p className="mt-4 text-lg leading-relaxed text-zinc-700 dark:text-zinc-300">
+        <p className="mt-4 text-base leading-relaxed text-zinc-700 sm:text-lg dark:text-zinc-300">
           {oneLiner}
         </p>
       </header>
       
-      <section className="mt-8 rounded-xl border border-zinc-200 bg-zinc-50 p-6 dark:border-zinc-800 dark:bg-zinc-900/50">
+      <section className="mt-8 rounded-xl border border-zinc-200 bg-zinc-50 p-4 sm:p-6 dark:border-zinc-800 dark:bg-zinc-900/50">
         <p className="mt-2 text-base leading-relaxed text-zinc-800 dark:text-zinc-200">
           {plainEnglish}
         </p>
@@ -67,7 +67,7 @@ export default function ConceptShell({
 
       <div className="mt-10 space-y-10">{children}</div>
 
-      <nav className="mt-16 flex items-stretch justify-between gap-3 border-t border-zinc-200 pt-6 dark:border-zinc-800">
+      <nav className="mt-12 flex flex-col items-stretch gap-3 border-t border-zinc-200 pt-6 sm:mt-16 sm:flex-row sm:justify-between dark:border-zinc-800">
         {prev ? (
           <Link
             href={`/concepts/${prev.slug}`}

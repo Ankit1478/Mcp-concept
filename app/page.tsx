@@ -58,15 +58,15 @@ const CONCEPTS = [
 
 export default function Home() {
   return (
-    <div className="mx-auto w-full max-w-5xl px-6 py-16">
+    <div className="mx-auto w-full max-w-5xl px-4 py-10 sm:px-6 md:py-16">
       <header>
         <p className="font-mono text-xs uppercase tracking-widest text-zinc-500">
           Live Demo
         </p>
-        <h1 className="mt-3 text-5xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-50">
+        <h1 className="mt-3 text-3xl font-semibold tracking-tight text-zinc-900 sm:text-4xl md:text-5xl dark:text-zinc-50">
           The Future of MCP
         </h1>
-        <p className="mt-4 max-w-2xl text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
+        <p className="mt-4 max-w-2xl text-base leading-relaxed text-zinc-600 sm:text-lg dark:text-zinc-400">
           Six ideas shaping how agents talk to tools, each as a working
           Next.js demo backed by a mock MCP server. Every concept has a
           before-and-after comparison with real round trips.
@@ -101,7 +101,7 @@ export default function Home() {
         <h2 className="mb-5 text-xs font-semibold uppercase tracking-widest text-zinc-500">
           Developer techniques
         </h2>
-        <div className="grid gap-4 md:grid-cols-3">
+        <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3">
           {CONCEPTS.filter((c) => c.bucket === "developer").map((c) => (
             <Card key={c.href} {...c} />
           ))}
@@ -112,7 +112,7 @@ export default function Home() {
         <h2 className="mb-5 text-xs font-semibold uppercase tracking-widest text-zinc-500">
           Protocol upgrades
         </h2>
-        <div className="grid gap-4 md:grid-cols-3">
+        <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3">
           {CONCEPTS.filter((c) => c.bucket === "protocol").map((c) => (
             <Card key={c.href} {...c} />
           ))}
